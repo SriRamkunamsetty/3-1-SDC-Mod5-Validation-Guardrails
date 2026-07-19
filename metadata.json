@@ -1,0 +1,6 @@
+{
+  "name": "Validation Guardrails",
+  "description": "An interactive playground and sandbox for testing LLM Tool Calling with real-time input/output Validation Guardrails and self-correcting error loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
